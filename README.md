@@ -4,6 +4,10 @@ Counts unique visitors in a video file or a live RTSP stream by their faces, and
 
 Each frame goes through: face detection (YOLOv8n-face, with 5 landmarks) → tracking → ArcFace embedding (InsightFace `w600k_mbf`) → matching against known faces, or registering a new one → entry and exit events. Everything runs on the CPU with ONNX Runtime and OpenCV.
 
+## Demo Video
+
+Watch the system running and final scorecard walkthrough: https://youtu.be/JGpOxow1OSw
+
 ## Setup
 
 Python 3.11 or 3.12.
